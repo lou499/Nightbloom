@@ -1,3 +1,4 @@
+
 /* NIGHTBLOOM — THE VEILED MOON
    Custom Lioden CSS
 */
@@ -32,9 +33,11 @@ a:hover {
   background: transparent !important;
   border-color: #34384f !important;
 }
+
 .col-md-9.col-xs-12 {
   background: transparent !important;
 }
+
 div.container.main {
   background: transparent !important;
 }
@@ -91,6 +94,7 @@ h2:after {
     margin-right: 3% !important;
   }
 }
+
 /* NIGHTBLOOM — LIODEN UI */
 
 .navbar,
@@ -114,12 +118,24 @@ h2:after {
 .panel,
 .panel-default,
 .sidebar,
-.feature,
-.cave-grid,
-.beetle-grid {
+.feature {
   background: rgba(12, 15, 27, .90) !important;
   color: #ddd9e8 !important;
   border-color: #454b68 !important;
+}
+
+/* NIGHTBLOOM — CAVE & MOUND BOXES */
+
+.cave-grid,
+.mound-grid {
+  background: rgba(12, 15, 27, .90) !important;
+  color: #eef1ff !important;
+  border: 1px solid #454b68 !important;
+}
+
+.cave-grid a,
+.mound-grid a {
+  color: #eef1ff !important;
 }
 
 .panel-heading {
@@ -157,6 +173,7 @@ button#label_currentChannel {
   color: #eef1ff !important;
   border-color: #454b68 !important;
 }
+
 /* NIGHTBLOOM — CHAT TEXT */
 
 .s-chat-message,
@@ -165,6 +182,7 @@ button#label_currentChannel {
 .s-chat-message__pinned {
   color: #eef1ff !important;
 }
+
 /* NIGHTBLOOM — ALERTS & TABLES */
 
 .alert-success,
@@ -201,12 +219,19 @@ td {
 }
 
 /* NIGHTBLOOM — LIONESS CAVES */
+
 img[src$="cavedefault.jpg"] {
   content: url("https://i.ibb.co/whgc2Bfd/file-000000006d0081f4a88ca34837ce74d8.png") !important;
+  width: 240px !important;
+  height: 120px !important;
+  object-fit: cover !important;
 }
 
 /* NIGHTBLOOM — BEETLE & LARVA MOUNDS */
+
 img[src$="beetlemound.png"] {
   content: url("https://i.ibb.co/jvBxj12w/file-0000000070e481f4a3b72c6f03ad8d5f.png") !important;
+  width: 130px !important;
+  height: 80px !important;
+  object-fit: cover !important;
 }
-
