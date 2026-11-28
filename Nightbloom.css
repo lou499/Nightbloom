@@ -209,3 +209,13 @@ img[src$="cavedefault.jpg"] {
 img[src$="beetlemound.png"] {
   content: url("https://i.ibb.co/jvBxj12w/file-0000000070e481f4a3b72c6f03ad8d5f.png") !important;
 }
+
+/* NIGHTBLOOM — LIONESS CAVES */
+img[src$="cavedefault.jpg"] {
+  content: url("https://i.ibb.co/whgc2Bfd/file-000000006d0081f4a88ca34837ce74d8.png") !important;
+}
+
+/* NIGHTBLOOM — BEETLE & LARVA MOUNDS */
+img[src$="beetlemound.png"] {
+  content: url("https://i.ibb.co/jvBxj12w/file-0000000070e481f4a3b72c6f03ad8d5f.png") !important;
+}
