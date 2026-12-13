@@ -4,7 +4,7 @@
 */
 
 body {
-  background: url("https://i.ibb.co/pvgMwd1m/1797163416042.jpg") center center fixed !important;
+  background: url("https://i.ibb.co/pvgMwd1m/1797163416042.jpg") center center / cover no-repeat fixed !important;
   color: #ddd9e8 !important;
   font-family: Georgia, "Times New Roman", serif !important;
 }
