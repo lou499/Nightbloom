@@ -235,3 +235,21 @@ img[src$="beetlemound.png"] {
   height: 80px !important;
   object-fit: cover !important;
 }
+
+/* NIGHTBLOOM — CELESTIAL CURRENCY ICONS */
+
+/* Silver Beetle → Silver Crescent Moon */
+img[src$="icon-beetle-silver.png"] {
+  content: url("https://i.ibb.co/jPt0PTfk/nightbloom-moon-transparent.png") !important;
+  width: 20px !important;
+  height: 20px !important;
+  object-fit: contain !important;
+}
+
+/* Golden Beetle → Sparkling Star */
+img[src$="icon-beetle-gold.png"] {
+  content: url("https://i.ibb.co/dsXpH2zJ/nightbloom-main-star-transparent.png") !important;
+  width: 20px !important;
+  height: 20px !important;
+  object-fit: contain !important;
+}
